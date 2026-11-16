@@ -89,6 +89,8 @@ spotted or better approaches are always welcome.
 *Iterative prompting mirrors iterative design:
 start broad, refine progressively.*
 
+![A small clay figure and a bowl on a sculptor's worktable.](media/images/ambiance1.jpg){.img-fluid height=3.5in}
+
 # Prerequisites and Setup
 
 To run the Shiny application produced in this post,
@@ -204,9 +206,6 @@ R -e "shiny::runApp('app.R', launch.browser=T)"
 ![A speech-bubble-shaped paper cutout pinned above a
 sketch of an app screen on a corkboard: a conversational
 interface shaping a design](media/images/ambiance2.jpg){.img-fluid height=3.5in}
-
-*The complete application after three iterative
-prompts.*
 
 # The Complete Application
 
@@ -563,11 +562,7 @@ without custom CSS.
 
 ![A pair programming session with notes and
 reference documentation
-visible](media/images/ambiance3.png){.img-fluid height=3.5in}
-
-*AI-assisted prototyping works best when the human
-provides architectural judgment and the AI provides
-code scaffolding.*
+visible](media/images/ambiance3.jpg){.img-fluid height=3.5in}
 
 ## Lessons Learned
 
